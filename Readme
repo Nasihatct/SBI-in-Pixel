@@ -1,0 +1,205 @@
+
+Batch10 inc.
+Sekolah Bina Insan Yayasan MSU
+Lot PT 7477, Jalan BP7,
+Bandar Bukit Puchong,
+47100 Puchong, Selangor,
+Malaysia
+
+PIXELATED SBI
+9th November 2026
+
+OVERVIEW
+*Project timeline  07/12/2026 - XX/04/2027
+*This project will be under ‘Jemputan’ categories.
+
+The SBI Game Development Project is a student-led initiative by Batch 10 of Sekolah Bina Insan, created in conjunction with Teachers' Day 2027. The project aims to develop a game that represents the school's identity, environment and community through an interactive digital experience.
+The project brings together students with different interests and skills in programming, storytelling, visual arts, audio production and quality assurance. Using Godot Engine as the primary development platform and GitHub for collaboration and version control, the team will work together to design, develop and publish a complete game as a special appreciation and tribute to all teachers. 
+
+GOALS
+Teachers' Day Appreciation – Create a meaningful digital tribute to honour and appreciate the teachers of SBI.
+
+School Representation – Showcase SBI's identity, environment, culture and community through an interactive game.
+
+Skill Development – Provide students with opportunities to learn game development, programming, digital art, storytelling and audio production.
+
+Teamwork & Collaboration – Develop effective communication, leadership and teamwork through a collaborative project.
+
+Technical Experience – Gain practical experience using Godot Engine, Git and GitHub in a real development environment.
+
+Creative Expression – Encourage students to transform their ideas, creativity and experiences into an interactive digital product.
+
+Legacy of Batch 10 – Produce a memorable project that represents Batch 10's creativity, effort and appreciation towards the SBI community.
+
+SPECIFICATIONS
+Project Identity
+- Project Name: SBI In Pixel
+- Organiser: Batch 10, Sekolah Bina Insan (SBI)
+- Occasion: Teachers' Day 2027
+- Project Type: Educational / School-Themed Game
+- Development Platform: Godot Engine
+- Version Control: GitHub
+
+ Game Specifications
+- Theme: School life and SBI environment.
+- Genre: To be determined.
+- Game Perspective: 2D - Mario, Sonic ,etc.
+- Visual Style: Pixelated.
+- Target Audience: SBI students, teachers and school community.
+- Language: English / Bahasa Melayu (to be determined).
+- Platform: PC / Web (to be determined).
+- Gameplay: Interactive gameplay featuring school-related activities, characters and environments.
+
+ Development Specifications
+- The game must be developed using Godot Engine.
+- GitHub must be used for version control and team collaboration.
+- All project assets and files must be properly organised.
+- The game must have a clear and consistent visual identity.
+- All major features must be tested before release.
+- The project must maintain proper documentation.
+
+ Quality Specifications
+- Stable gameplay with minimal bugs and glitches.
+- Functional user interface and controls.
+- Consistent visual and audio presentation.
+- Smooth transitions between game scenes.
+- Optimised performance for the selected platform.
+- Proper handling of game progress and player data, if applicable.
+
+ Final Deliverables
+- A complete and playable game.
+- Game source files and project repository.
+- Original or properly credited game assets.
+- Basic documentation and development records.
+- Can work as resume for students to apply for scholarships and jobs in the future
+- A final presentation or demonstration for Teachers' Day 2027.
+
+ROLES
+Software Developer / producer  : Ahmad Nasih
+Engineer(programmer) 2-3 person : Nik Zareef, Ahmad Nasih
+Story Writer - 1 person : Wan Qais
+Visual artist - 2-3 person :
+Audio artist - 1 person :
+QA(Quality Assurance) - 2 person :
+
+TEAM ROLES & RESPONSIBILITY
+1. Software Developer / Producer – Nasih
+Oversees the overall game development process, manages the team, plans development tasks, coordinates between departments, and ensures the game meets its objectives and deadlines.
+2. Engineer (Programmer) - Zareef & Nasih
+Responsible for writing and implementing the game code, developing game mechanics, controlling character movements, creating interactive features, and fixing technical issues.
+3. Story Writer - Qais
+Develops the game's storyline, creates characters and dialogues, plans missions and events, and ensures the game's narrative is engaging and consistent.
+4. Visual Artist
+Designs and creates the game's visual elements, including characters, environments, buildings, objects, textures, user interfaces, and other graphical assets.
+5. Audio Artist
+Creates and manages the game's audio elements, including background music, sound effects, ambient sounds, and character sounds to enhance the gaming experience.
+7. QA (Quality Assurance)
+Tests the game to identify bugs, glitches, and technical problems. Ensures gameplay works properly, checks the quality of each feature, and provides feedback for improvements.
+
+TEAM REQUIREMENTS & QUALIFICATIONS 
+1. Mental Requirements
+- Willingness to learn new skills and technologies.
+- Strong commitment and sense of responsibility.
+- Self-discipline and good time management.
+- Patience when learning and facing challenges.
+- Creative, critical and logical thinking.
+- Open to constructive criticism and feedback.
+- Ability to work in a team.
+- Willingness to learn from mistakes.
+- Initiative to find solutions independently.
+- Consistency in completing assigned tasks.
+
+2. Technical Requirements
+- Basic computer literacy.
+- Willingness to learn Godot Engine.
+- Willingness to learn Git and GitHub.
+- Ability to use the internet for research and learning.
+- Basic file management and organisation skills.
+- Willingness to learn relevant software and tools.
+- Basic understanding of digital technology.
+
+Godot Engine – Device Requirements
+1.Hardware Requirements
+
+Component
+Minimum
+Recommended
+OS
+Windows 10 (64-bit)
+Windows 11 (64-bit)
+Processor
+Intel Core i3 / AMD Ryzen 3
+Intel Core i5 / AMD Ryzen 5
+RAM
+4 GB
+8–16 GB
+Storage
+5 GB free space
+10–20 GB free space
+Graphics
+Integrated Graphics
+Modern Integrated / Dedicated GPU
+Display
+1280 × 720
+1920 × 1080
+Internet
+Required for downloads and collaboration
+Stable broadband / Wi-Fi
+
+
+2.Software Requirements
+
+Software
+Purpose
+Godot Engine 4.x
+Main game development
+Git
+Version control
+GitHub
+Project collaboration and file hosting
+Visual Studio Code (Optional)
+Code editing
+Google Drive
+Document and file management.
+Discord and Whatsapp
+Team communication
+Web Browser
+Research and documentation
+
+
+3. Additional Requirements
+- A laptop or desktop computer.
+- Keyboard and mouse.
+- Stable internet connection.
+- Sufficient battery life or access to a power supply.
+- Ability to install and run the required software.
+4.  Important Notes
+- All programmers should use the same Godot version.
+- All team members should have access to the GitHub repository.
+- Godot does not require a dedicated graphics card for basic 2D game development.
+- 8 GB RAM is recommended for a comfortable development experience.
+
+3. Working Requirements
+- Willingness to participate in team discussions and meetings.
+- Commitment to completing assigned tasks.
+- Ability to follow instructions and guidelines.
+- Willingness to collaborate with other departments.
+- Regular progress updates.
+- Ability to accept and implement feedback.
+- Commitment to project deadlines.
+
+4. Role-Specific Learning Requirements
+No prior experience is required. However, each member must be willing to learn:
+- Programmer: GDScript, programming logic and debugging.
+- Story Writer: Storytelling, world-building and character development.
+- Visual Artist: Digital illustration, graphic design and animation.
+- Audio Artist: Sound design, music production and audio editing.
+- QA: Game testing, bug identification and bug reporting.
+- Producer: Project management, scheduling and team coordination.
+
+Overall Principle: Prior experience is not mandatory. A strong willingness to learn, commitment, discipline and teamwork are the main requirements for joining the project.
+
+Made by
+NASIH
+9/11/2026
+

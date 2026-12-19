@@ -205,7 +205,8 @@ script = ExtResource("1_i64fm")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=605667757]
 sprite_frames = SubResource("SpriteFrames_co5wr")
 autoplay = "default"
-frame_progress = 0.913303
+frame = 9
+frame_progress = 0.48979396
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=666234243]
 shape = SubResource("CircleShape2D_co5wr")

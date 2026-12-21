@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://cy2fu0f84ch7r"]
+
+[ext_resource type="Texture2D" uid="uid://me270abslxtw" path="res://assets/sprites/buttons.png" id="1_y00ga"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_t2h6f"]
+load_path = "res://.godot/imported/buttons.png-96d40541cdc559d68cb1cf4f99b38443.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_10p8b"]
+atlas = SubResource("CompressedTexture2D_t2h6f")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ng54d"]
+load_path = "res://.godot/imported/buttons.png-96d40541cdc559d68cb1cf4f99b38443.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bjhk4"]
+atlas = SubResource("CompressedTexture2D_ng54d")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wi4il"]
+load_path = "res://.godot/imported/buttons.png-96d40541cdc559d68cb1cf4f99b38443.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bdiow"]
+atlas = SubResource("CompressedTexture2D_wi4il")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_g6yr1"]
+load_path = "res://.godot/imported/buttons.png-96d40541cdc559d68cb1cf4f99b38443.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gshsq"]
+atlas = SubResource("CompressedTexture2D_g6yr1")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7r6hg"]
+load_path = "res://.godot/imported/buttons.png-96d40541cdc559d68cb1cf4f99b38443.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dkwmy"]
+atlas = SubResource("CompressedTexture2D_7r6hg")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qeva4"]
+load_path = "res://.godot/imported/buttons.png-96d40541cdc559d68cb1cf4f99b38443.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_llj2v"]
+atlas = SubResource("CompressedTexture2D_qeva4")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qalms"]
+atlas = ExtResource("1_y00ga")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1pgsh"]
+atlas = ExtResource("1_y00ga")
+region = Rect2(48, 16, 16, 16)
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1024569663]
+
+[node name="Left" type="TouchScreenButton" parent="." unique_id=1711873812]
+position = Vector2(16, 109)
+texture_normal = SubResource("AtlasTexture_10p8b")
+texture_pressed = SubResource("AtlasTexture_bjhk4")
+action = "ui_left"
+
+[node name="Right" type="TouchScreenButton" parent="." unique_id=270995731]
+position = Vector2(35, 109)
+texture_normal = SubResource("AtlasTexture_bdiow")
+texture_pressed = SubResource("AtlasTexture_gshsq")
+action = "ui_right"
+
+[node name="Jump" type="TouchScreenButton" parent="." unique_id=1499323935]
+position = Vector2(205, 111)
+texture_normal = SubResource("AtlasTexture_dkwmy")
+texture_pressed = SubResource("AtlasTexture_llj2v")
+action = "jump"
+
+[node name="Interact" type="TouchScreenButton" parent="." unique_id=68276192]
+position = Vector2(185, 111)
+texture_normal = SubResource("AtlasTexture_qalms")
+texture_pressed = SubResource("AtlasTexture_1pgsh")
+action = "interact"

@@ -18,7 +18,7 @@ func _physics_process(delta: float) -> void:
 
 
 	# handle the movement/deceleration.
-	var direction := Input.get_axis("move_left", "move_right")
+	var direction := Input.get_axis("ui_left", "ui_right")
 	if direction:
 		velocity.x = direction * SPEED
 	else:

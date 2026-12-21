@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://ba6lqcmtc4dpg"]
 
+[ext_resource type="PackedScene" uid="uid://cy2fu0f84ch7r" path="res://scenes/TouchControl.tscn" id="1_gee14"]
 [ext_resource type="Script" uid="uid://clmmkj5pbv7cg" path="res://scripts/game_manager.gd" id="1_u5sy4"]
 [ext_resource type="PackedScene" uid="uid://4selu6prto6o" path="res://scenes/Player.tscn" id="1_yqjtg"]
 [ext_resource type="PackedScene" uid="uid://b1djy2se2sbgg" path="res://scenes/platform.tscn" id="2_lnu2h"]
@@ -393,6 +394,13 @@ _data = {
 }
 
 [node name="Game" type="Node2D" unique_id=1462592269]
+
+[node name="TouchControl" type="Node" parent="." unique_id=1001663962]
+
+[node name="CanvasLayer" parent="TouchControl" unique_id=1024569663 instance=ExtResource("1_gee14")]
+offset = Vector2(-15.65, -6.345)
+scale = Vector2(5, 5)
+transform = Transform2D(5, 0, 0, 5, -15.65, -6.345)
 
 [node name="GameManager" type="Node" parent="." unique_id=366230919]
 unique_name_in_owner = true
